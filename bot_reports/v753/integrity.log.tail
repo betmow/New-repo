@@ -1,8 +1,3 @@
-v7.5.3 data check 2026-11-29 20:40:01Z: PASS
-OK   1m bars last 50 h: 2970 compared, 0 differ, 0 missing
-OK   daily bars last 10 days: 9 compared, 0 differ
-OK   OI cache: 8638 snapshots over 30.0 days, 0 gaps, 0 zeros, last 2026-11-29 20:30:00+00:00
-OK   re-sizing of 0 recent v7.5.3 rows on fresh data: 0 differences
 v7.5.3 data check 2026-11-30 08:40:02Z: PASS
 OK   1m bars last 50 h: 2970 compared, 0 differ, 0 missing
 OK   daily bars last 10 days: 9 compared, 0 differ
@@ -57,4 +52,9 @@ v7.5.3 data check 2026-12-05 08:40:02Z: REPAIRED
 OK   1m bars last 50 h: 2970 compared, 0 differ, 0 missing
 OK   daily bars last 10 days: 9 compared, 0 differ
 FIXED OI cache was 8624 snapshots over 30.0 days, 1 gaps, 0 zeros, last 2026-12-05 08:30:00+00:00; now 8640 snapshots over 30.0 days, 0 gaps, 0 zeros, last 2026-12-05 08:40:00+00:00 (remaining gaps = minutes Binance does not serve)
+OK   re-sizing of 0 recent v7.5.3 rows on fresh data: 0 differences
+v7.5.3 data check 2026-12-05 20:40:01Z: PASS
+OK   1m bars last 50 h: 2970 compared, 0 differ, 0 missing
+OK   daily bars last 10 days: 9 compared, 0 differ
+OK   OI cache: 8638 snapshots over 30.0 days, 0 gaps, 0 zeros, last 2026-12-05 20:30:00+00:00
 OK   re-sizing of 0 recent v7.5.3 rows on fresh data: 0 differences
