@@ -1,7 +1,7 @@
-snapshot 2026-12-06 07:10:02.018639+00:00 UTC (intraday)
+snapshot 2026-12-06 13:10:02.320032+00:00 UTC (intraday)
 btcshadow: active
 btccollector: active
-disk used 12%, free 108.5 GB
+disk used 12%, free 108.4 GB
 crontab:
 10 0 * * * cd /root/btc-shadow && /root/btc-shadow/venv/bin/python rollup_push.py >> /root/btc-shadow/rollup.log 2>&1
 22 * * * * cd /root/btc-shadow && /root/btc-shadow/venv/bin/python watchdog.py quick  >> /root/btc-shadow/watchdog/cron.log 2>&1
@@ -18,3 +18,6 @@ crontab:
 25 9,21 * * * cd /root/btc753 && venv/bin/python v753/parity_audit.py --bot-dir /root/btc753/shadow_data --out-dir v753_data --since 2026-11-25T14:45 --env /root/btc753/.env > /dev/null 2>> v753_data/parity.log
 3,18,33,48 * * * * cd /root/btc753 && venv/bin/python v753/v7532_daily.py --bot-dir /root/btc753/shadow_data --out-dir /root/btc753/v753_data --env /root/btc753/.env >> v753_data/daily.log 2>&1
 27 * * * * cd /root/btc753 && venv/bin/python v7532_watch.py >> v753_data/watch.log 2>&1
+* * * * * cd /root/hl741 && PYTHONPATH=/root/hl741 /root/hl741/venv/bin/python -m hl741.run executor --config /root/hl741/data_trend/hl741.env >> /root/hl741/data_trend/cron.log 2>&1 # hl741 executor trend
+3-59/5 * * * * cd /root/hl741 && PYTHONPATH=/root/hl741 /root/hl741/venv/bin/python -m hl741.run guard --root /root/hl741 >> /root/hl741/guard/cron.log 2>&1 # hl741 guard
+44 1,5,9,13,17,21 * * * /usr/bin/python3 /root/hl741_push/hl741_push.py >> /root/hl741_push/push.log 2>&1
