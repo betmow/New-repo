@@ -1,4 +1,4 @@
-snapshot 2026-12-13 23:10:02.442250+00:00 UTC (intraday)
+snapshot 2026-12-14 00:38:22.879228+00:00 UTC (daily)
 btcshadow: active
 btccollector: active
 disk used 13%, free 108.0 GB
