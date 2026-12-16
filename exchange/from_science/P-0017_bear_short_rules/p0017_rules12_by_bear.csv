@@ -1,0 +1,11 @@
+rule,bear,trades,base,sumR,meanR,sumR_cost015,DD,top3_share
+R1 slow short,B1 2018-19,17,17,4.77,0.28,4.74,0.76,1.25
+R1 slow short,B2 2020,5,5,-1.68,-0.335,-1.68,1.68,
+R1 slow short,B3 2021,12,12,-2.22,-0.185,-2.23,2.22,
+R1 slow short,B4 2022,25,25,1.9,0.076,1.87,1.26,0.99
+R1 slow short,B5 2025-26,19,19,4.19,0.22,4.15,0.45,0.56
+R2 slow short + pyramid,B1 2018-19,57,17,5.59,0.098,5.51,4.03,1.07
+R2 slow short + pyramid,B2 2020,5,5,-1.68,-0.335,-1.68,1.68,
+R2 slow short + pyramid,B3 2021,28,12,-5.72,-0.204,-5.74,5.72,
+R2 slow short + pyramid,B4 2022,69,25,4.63,0.067,4.54,4.0,0.41
+R2 slow short + pyramid,B5 2025-26,69,19,5.45,0.079,5.36,2.2,0.43
