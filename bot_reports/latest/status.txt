@@ -1,7 +1,7 @@
-snapshot 2026-12-18 23:10:01.882168+00:00 UTC (intraday)
+snapshot 2026-12-19 00:38:24.786300+00:00 UTC (daily)
 btcshadow: active
 btccollector: active
-disk used 13%, free 107.8 GB
+disk used 13%, free 107.7 GB
 crontab:
 10 0 * * * cd /root/btc-shadow && /root/btc-shadow/venv/bin/python rollup_push.py >> /root/btc-shadow/rollup.log 2>&1
 22 * * * * cd /root/btc-shadow && /root/btc-shadow/venv/bin/python watchdog.py quick  >> /root/btc-shadow/watchdog/cron.log 2>&1
