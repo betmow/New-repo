@@ -1,9 +1,3 @@
-/root/btc753/venv/lib/python3.12/site-packages/numpy/_core/_methods.py:49: RuntimeWarning: invalid value encountered in reduce
-  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
-/root/btc753/v753/edge_monitor.py:117: RuntimeWarning: invalid value encountered in scalar divide
-  th = 0.5 * (lo + hi); w = np.exp(th * (x - x.max())); m = (w * x).sum() / w.sum()
-
-===== profile v751: closed shadow trades 26 ({'trend': 24, 'RE': 2})
           group  n_live  live_mean  ref_mean  cusum  cusum_h  sprt_llr  sprt_A_cal  dd_now  dd_now_p status                                        reasons
             ALL      26      0.639     0.623  1.423   53.101     0.215       8.633   0.000     1.000  GREEN                                               
         kind=R1       0        NaN     0.143    NaN      NaN       NaN         NaN     NaN       NaN   GREY insufficient reference (<20) or no live trades
@@ -60,6 +54,12 @@ sleeve=T330@240       1      0.414     0.342  0.000    2.580    -0.124       2.7
 OVERALL v753 (ALL row): GREEN  |  trend book: GREEN  ->  keep the sizing of this profile
   flagC=ON: AMBER -> set the flagC state to x1 ("off") until the next review
 suggested config (NOT applied): {"off": ["flagC"]} -> review, then copy to v753_data/v753_config.json
+
+===== profile v751: closed shadow trades 0 ({})
+OVERALL: GREY - no closed trades yet -> fewer than 10 closed trades: no decision
+
+===== profile v753: closed shadow trades 0 ({})
+OVERALL: GREY - no closed trades yet -> fewer than 10 closed trades: no decision
 
 ===== profile v751: closed shadow trades 0 ({})
 OVERALL: GREY - no closed trades yet -> fewer than 10 closed trades: no decision
